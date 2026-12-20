@@ -1,5 +1,4 @@
-# MiPrimerRepo
-esta es una descripción
+# MiPrimerRepo esta es una descripción
 
 
 haciendo una pequeña modificacion
@@ -11,3 +10,5 @@ intentando mejorar en esto
 de nuevo intentando
 
 cambio final de mi repositorio
+
+ESTE ES UN CAMBIO DESDE DEVELOPER01
